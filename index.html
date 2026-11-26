@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinan Tokkaya · Portfolio</title>
+<meta name="description" content="Sinan Tokkaya – Portfolio: Cybersecurity, IT Governance, Projekte und Kontakt.">
+<meta property="og:title" content="Sinan Tokkaya · Portfolio">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header id="site-header" class="hero-zone">
+  <nav>
+    <a href="#home" class="logo navpill">ST</a>
+    <div id="nav-links" class="navpill">
+      <a href="#projects" data-i18n="nav.projects">Projekte</a>
+      <a href="#motivation" data-i18n="nav.motivation">Motivation</a>
+      <a href="#experience" data-i18n="nav.experience">Erfahrung</a>
+      <a href="#highlights" data-i18n="nav.highlights">Highlights</a>
+      <a href="#interests" data-i18n="nav.interests">Interessen</a>
+      <a href="#profile" data-i18n="nav.profile">Überblick</a>
+      <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+    </div>
+    <button id="nav-toggle" aria-label="Menü" aria-expanded="false" data-i18n="nav.menu">Menü</button>
+    <div id="nav-cta">
+      <a href="assets/Lebenslauf.pdf" download class="btn-acc" data-i18n="cta.cv">Lebenslauf</a>
+      <a href="#" id="nav-cta-email" class="btn-ghost js-email" data-i18n="cta.email">E-Mail</a>
+    </div>
+    <div class="lang-switch navpill keepborder">
+      <button data-lang="de" class="on">DE</button>
+      <button data-lang="en">EN</button>
+    </div>
+    <div id="nav-panel"></div>
+  </nav>
+  <div id="scroll-progress" aria-hidden="true"></div>
+</header>
+
+<div id="model3d" aria-hidden="true"></div>
+
+<main>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="home">
+    <div id="hero-stage">
+
+      <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+      <div id="hero-cta">
+        <a href="assets/Lebenslauf.pdf" download class="btn-acc" data-i18n="cta.cvLong">Lebenslauf herunterladen</a>
+        <a href="#" class="btn-ghost js-email" data-i18n="cta.emailMe">Schreib mir</a>
+      </div>
+
+      <div id="name-marquee" aria-hidden="true">
+        <div class="row"><div class="track"></div></div>
+        <div class="row rev"><div class="track"></div></div>
+      </div>
+
+      <div id="portrait">
+        <div id="portrait-layer">
+          <img src="assets/img/CV_Foto_Schwarz_Weiss.png" alt="Portrait">
+          <canvas id="portrait-color-canvas" aria-hidden="true"></canvas>
+        </div>
+      </div>
+
+      <div id="stickers" aria-hidden="true">
+        <div class="sticker" data-depth="0.05" style="top: 24%; left: 10%; --d: 0.3s;">
+          <div class="st st-blue" style="rotate: -7deg; --fd: 7s;">IT-Security-Enthusiast</div>
+        </div>
+        <div class="sticker" data-depth="0.11" style="top: 38%; right: 8%; --d: 0.45s;">
+          <div class="st st-white" style="rotate: 5deg; --fd: 5.5s; --fo: -2s;">Werkstudent</div>
+        </div>
+        <div class="sticker" data-depth="0.09" style="top: 42%; left: 4%; --d: 0.52s;">
+          <div class="st st-white" style="rotate: -4deg; --fd: 6s; --fo: -1.5s;">Bachelorstudent</div>
+        </div>
+        <div class="sticker" data-depth="0.08" style="top: 62%; left: 12%; --d: 0.6s;">
+          <div class="st st-outline" style="rotate: 4deg; --fd: 6.5s; --fo: -1s;">Snowboardlehrer</div>
+        </div>
+        <div class="sticker" data-depth="0.13" style="top: 72%; right: 13%; --d: 0.75s;">
+          <div class="st st-glass" style="rotate: -5deg; --fd: 5s; --fo: -3s;">Entdecker</div>
+        </div>
+        <div class="sticker" data-depth="0.16" style="top: 17%; right: 24%; --d: 0.9s;">
+          <div class="st st-dark" style="rotate: 3deg; --fd: 8s; --fo: -4s;">Systemdenker</div>
+        </div>
+      </div>
+
+      <div id="signature" aria-label="$ whoami">
+        <span class="term-prompt">$</span><span class="term-text"></span><span class="term-cursor" aria-hidden="true"></span>
+      </div>
+
+      <p id="hero-badge"><span>Learning. Building. Improving.</span></p>
+    </div>
+  </section>
+
+  <div id="hero-skew" aria-hidden="true" data-skew>
+    <div class="track" id="skew-track"></div>
+  </div>
+
+  <!-- ===================== STATEMENT ===================== -->
+  <section id="statement" aria-label="Statement">
+    <p data-reveal>Ein neugieriger Kopf, der entdeckt, was die Welt zu bieten hat.</p>
+    <p data-reveal>Vielseitige Interessen, große Ambitionen und keine Absicht, stehen zu bleiben.</p>
+  </section>
+
+  <!-- ===================== PROJEKTE ===================== -->
+  <section id="projects" class="section">
+    <div class="sec-head" data-reveal="left" data-parallax="0.06"><h2 data-i18n="nav.projects">Projekte</h2></div>
+
+    <!-- Projekt 1: Homelab – volle Breite mit interaktivem Netzplan -->
+    <article class="project wide">
+      <div class="p-text" data-reveal>
+        <span class="p-num" aria-hidden="true">1</span>
+        <h3>Persönliches Cybersecurity Homelab</h3>
+        <div class="tags"><span class="tag">Eigenprojekt</span><span class="tag">IT-Infrastruktur</span><span class="tag warn">In Entwicklung · seit Sep. 2026</span></div>
+        <p class="body-text">Aufbau und Betrieb einer virtualisierten IT-Infrastruktur zur praktischen Vertiefung meiner Kenntnisse in Cybersecurity, Netzwerktechnik und Systemadministration. Die Umgebung umfasst virtuelle Systeme und containerisierte Dienste.</p>
+        <p class="p-meta">Konzeption, Implementierung &amp; Betrieb</p>
+        <!-- Architekturprinzipien -->
+        <div class="principles">
+          <span class="pr-k">Architekturprinzipien</span>
+          <p>Die Konzeption der Infrastruktur orientiert sich an etablierten Prinzipien für einen sicheren, modularen und kontrollierbaren IT-Betrieb.</p>
+          <ul><li>Security by Design</li><li>Least Privilege</li><li>Default Deny</li><li>Defense in Depth</li><li>Network Segmentation</li><li>Service Isolation</li><li>Virtualization</li><li>Data Sovereignty</li><li>Observability</li><li>Automation</li></ul>
+        </div>
+      </div>
+      <div class="p-media demo-wrap" data-reveal="scale">
+        <div class="demo-label">
+          <span data-i18n="nm.explore">Infrastruktur erkunden</span>
+          <svg width="22" height="34" viewBox="0 0 22 34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v29"/><path d="M3 23l8 8 8-8"/></svg>
+        </div>
+        <!-- Interaktiver Netzplan, Inhalte in js/netmap.js -->
+        <div id="netmap" class="nm-card"></div>
+      </div>
+    </article>
+
+    <!-- Projekt 2: EasyCart – Text links, Video rechts (Endlosschleife) -->
+    <article class="project media-xl">
+      <div class="p-text" data-reveal>
+        <span class="p-num" aria-hidden="true">2</span>
+        <h3>EasyCart – smarter Einkaufsplaner</h3>
+        <div class="tags"><span class="tag">Teamprojekt</span><span class="tag">Full-Stack Web-App</span><span class="tag ok">Abgeschlossen · Feb. 2025</span></div>
+        <p class="body-text">Entwicklung eines webbasierten Einkaufsplaners im Rahmen eines studentischen Teamprojekts in Zusammenarbeit mit AEB. Die Anwendung bündelt Einkaufsbedarfe, erstellt automatisch Einkaufslisten und unterstützt die Bestellplanung. Das Full-Stack-Projekt wurde mit einem Stipendium ausgezeichnet.</p>
+        <p class="p-meta">Vue 3 · TypeScript · Node.js · REST API<br>Okt. 2024 – Feb. 2025</p>
+      </div>
+      <div class="p-media frame frame-video frame-clean" data-reveal="scale">
+        <div class="frame-inner"><video class="js-autoplay" src="assets/img/easycart.mp4" poster="assets/img/easycart.png" autoplay muted loop playsinline preload="metadata" aria-label="EasyCart Web-App in Aktion"></video></div>
+      </div>
+    </article>
+
+    <!-- Projekt 3: Snowboardlehrer -->
+    <article class="project media-lg">
+      <div class="p-text" data-reveal>
+        <span class="p-num" aria-hidden="true">3</span>
+        <h3>DSV-Snowboard-Lehrer</h3>
+        <div class="tags"><span class="tag">Ehrenamtlich</span><span class="tag">Ski Hohenacker</span></div>
+        <p class="body-text">Beim Ski-Verein Hohenacker verbinde ich meine Leidenschaft für den Snowboardsport mit ehrenamtlichem Engagement. Als ausgebildeter DSV-Snowboardlehrer gebe ich Kurse und bringe darüber hinaus meine IT-Kenntnisse bei der Weiterentwicklung der Vereinswebsite und der Software für den jährlichen Skibasar ein.</p>
+        <p class="p-meta">SV Hohenacker · Ehrenamtliches Engagement &amp; DSV-Snowboardlehrer Grundstufe</p>
+      </div>
+      <div class="p-media frame frame-clean" data-reveal="scale">
+        <div class="frame-inner"><img src="assets/img/DSV-Snowboard-Lehrer.jpeg" alt="Sinan als DSV-Snowboardlehrer auf der Piste" loading="lazy" style="object-position: center 55%;"></div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===================== MOTIVATION ===================== -->
+  <section id="motivation" class="section">
+    <div class="sec-head" data-reveal="left" data-parallax="0.06"><h2 data-i18n="nav.motivation">Motivation</h2></div>
+    <p class="lead" data-reveal>IT-Sicherheit ist kein Ziel. Sie ist ein kontinuierlicher Prozess des Lernens, Anpassens und Verbesserns.</p>
+    <p class="body-text" data-reveal>Was mich an der Cybersicherheit besonders fasziniert, ist ihre Vielseitigkeit. Neben technischen Themen wie Netzwerken, Systemen und Sicherheitsmechanismen spielen auch menschliches Verhalten und Psychologie eine wichtige Rolle. Gerade dieses Zusammenspiel macht das Gebiet für mich so interessant.</p>
+    <p class="body-text" data-reveal>Mir gefällt, dass es in der IT-Sicherheit nicht die eine richtige Lösung gibt. Es gibt immer etwas Neues zu lernen, bestehende Ansätze zu hinterfragen oder Dinge besser zu machen. Genau das motiviert mich, mich auch außerhalb meines Studiums und meiner Arbeit mit diesen Themen auseinanderzusetzen.</p>
+    <p class="body-text" data-reveal>Diese Neugier begleitet mich auch außerhalb der IT. Ob beim Snowboarden, Motorradfahren oder Kraftsport – ich probiere gerne Neues aus, stelle mich Herausforderungen und möchte mich in dem, was ich mache, weiterentwickeln.</p>
+    <p class="body-text" data-reveal>Ich glaube nicht, dass der Lernprozess jemals wirklich endet.</p>
+  </section>
+
+  <!-- ===================== MINDSET ===================== -->
+  <section id="mindset" class="section band">
+    <div class="sec-head" data-reveal="left" data-parallax="0.06"><h2>Mindset</h2></div>
+    <div>
+      <div class="mind-row" data-reveal><span aria-hidden="true">1</span><p>Was selbstverständlich scheint, verdient es, hinterfragt zu werden.</p></div>
+      <div class="mind-row" data-reveal><span aria-hidden="true">2</span><p>Persönliches Wachstum beginnt außerhalb der Komfortzone.</p></div>
+      <div class="mind-row" data-reveal><span aria-hidden="true">3</span><p>Möglichkeiten entstehen durch Eigeninitiative, nicht durch Abwarten.</p></div>
+    </div>
+  </section>
+
+  <!-- ===================== ERFAHRUNG ===================== -->
+  <section id="experience">
+    <div id="exp-sticky">
+      <div class="exp-inner">
+        <div class="sec-head" data-reveal="left" data-parallax="0.06"><h2 data-i18n="nav.experience">Erfahrung</h2></div>
+      </div>
+      <div id="exp-track">
+        <article class="exp-card" data-reveal><span class="dot" aria-hidden="true"></span><span class="when">Aktuell</span><h3>Bachelorarbeit</h3><span class="where">Universität Stuttgart · LBBW</span><p>Einsatz von KI zur Verbesserung der Effektivität und Effizienz von SIEM-Systemen bei Anomalieerkennung und Alert-Handling in SOCs.</p></article>
+        <article class="exp-card" data-reveal><span class="dot" aria-hidden="true"></span><span class="when">seit 03/2025</span><h3>Werkstudent IT-Governance &amp; Cyber Defense</h3><span class="where">LBBW</span><p>Im ersten Jahr lag mein Fokus auf IT-Risikomanagement, IT-Compliance und IT-Governance – und mit ihm wuchs mein Interesse an IT-Sicherheit. Im zweiten Jahr verlagerte sich mein Schwerpunkt auf operative Cybersecurity, Sicherheitstechnologien und technische Grundlagen.</p></article>
+        <article class="exp-card" data-reveal><span class="dot" aria-hidden="true"></span><span class="when">seit 10/2023</span><h3>B. Sc. Wirtschaftsinformatik</h3><span class="where">Universität Stuttgart</span><p>Durch die Grundlagen der Informatik und praktische Erfahrungen in der Softwareentwicklung entstand meine Begeisterung für Technologie. Im Laufe des Studiums erweiterte ich meine Perspektive um digitale Produkte, Entrepreneurship und betriebswirtschaftliche Themen.</p></article>
+        <article class="exp-card" data-reveal><span class="dot" aria-hidden="true"></span><span class="when">01–04/2023</span><h3>Ferienjob</h3><span class="where">Mercedes-Benz</span><p>Mein erster Einblick, wie eng Geschäftsprozesse, IT und operative Abläufe zusammenhängen. Genau dieses Zusammenspiel hat mein Interesse an Wirtschaftsinformatik geweckt – und am Ende den Ausschlag für mein Studium gegeben.</p></article>
+        <article class="exp-card" data-reveal><span class="dot" aria-hidden="true"></span><span class="when">2022</span><h3>Abitur</h3><span class="where">Gustav-Stresemann-Gymnasium</span><p>Mit dem Abitur und dem Erreichen der Volljährigkeit begann eine prägende Phase meiner persönlichen Entwicklung. Rückblickend gehört das darauffolgende Jahr bis heute zu den lehrreichsten meines Lebens.</p></article>
+      </div>
+      <div class="exp-bar" aria-hidden="true">
+        <div class="rail">
+          <div id="exp-progress">
+            <svg width="14" height="12" viewBox="0 0 14 12" fill="none" stroke="var(--acc)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h11"/><path d="M7 1l5 5-5 5"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HIGHLIGHTS ===================== -->
+  <section id="highlights" class="section band">
+    <div class="sec-head" data-reveal="left" data-parallax="0.06"><h2>Highlights</h2></div>
+    <!-- Versetzte Collage: Foto + überlappende Karte, rechte Spalte tiefer mit leichtem Parallax -->
+    <div class="hl-mosaic">
+      <div class="hl-col hl-col-l">
+        <figure class="hl-item hl-a" data-reveal>
+          <div class="hl-ph"><img src="assets/img/motorrad.jpg" alt="Sinan mit dem Motorrad auf einer Passstraße in den Alpen" loading="lazy" style="object-position: center 45%;"></div>
+          <article class="hl-card"><h3>Solo-Motorradreise</h3><p>Zwei Wochen allein durch Frankreich, Italien, die Schweiz und Österreich, mit dem Auto und dem Motorrad auf dem Anhänger. Bergpässe, neue Orte und niemand, der den Plan vorgibt. Die Reise hat mir gezeigt, wie gut ich mich auf mich selbst verlassen kann.</p></article>
+        </figure>
+        <figure class="hl-item hl-c" data-reveal>
+          <div class="hl-ph"><img src="assets/img/powerlifting.jpg" alt="Kreuzheben auf der Wettkampfbühne einer Landesmeisterschaft im Kraftdreikampf" loading="lazy" style="object-position: center 60%;"></div>
+          <article class="hl-card"><h3>Kraftdreikampf-Wettkampf</h3><p>Aus Beständigkeit wurde mehr: Mein Hobby Kraftsport habe ich so konsequent weiterentwickelt, dass ich an einer Landesmeisterschaft im Kraftdreikampf teilgenommen habe.</p></article>
+        </figure>
+        <article class="hl-card hl-solo hl-d" data-reveal><h3>Vortragsreihe „Entrepreneurship“</h3><p>Jede Woche andere Gründer und Experten aus den unterschiedlichsten Branchen: In der Vortragsreihe an der Uni habe ich aus erster Hand erfahren, wie aus Ideen Unternehmen werden und worauf es bei Innovation und Wachstum in der Praxis ankommt.</p></article>
+      </div>
+      <div class="hl-col hl-col-r" data-parallax="0.12">
+        <figure class="hl-item hl-b" data-reveal>
+          <div class="hl-ph"><img src="assets/img/lbbw.jpg" alt="Sinan mit dem DFB-Pokal vor dem Wappen des VfB Stuttgart" loading="lazy" style="object-position: center 30%;"></div>
+          <article class="hl-card"><h3>LBBW × VfB Stuttgart</h3><p>Durch die LBBW als Sponsor des VfB Stuttgart hatte ich die Chance, nach dem DFB-Pokalsieg den Pokal aus nächster Nähe zu sehen.</p></article>
+        </figure>
+        <article class="hl-card hl-solo hl-e" data-reveal><h3>Student2Startup</h3><p>Über das Programm der Wissensfabrik – Unternehmen für Deutschland e. V. habe ich ein Start-up bei der Markteintrittsstrategie für ein digitales Produkt unterstützt. Im Fokus standen direkter Kundenzugang, B2B-Vertrieb und ein Plan für langfristiges Wachstum.</p></article>
+        <!-- Mini-Terminal mit Easter Egg (zählt als eigenes Kapitel, nicht in der Navbar) -->
+        <div class="hl-term hl-f" data-reveal>
+          <span class="sec-idx" aria-hidden="true"></span>
+          <div id="egg-term" class="nm-card eg-card"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS & INTERESSEN ===================== -->
+  <section id="interests" class="section">
+    <div class="sec-head" data-reveal="left" data-parallax="0.06"><h2>Skills &amp; Interessen</h2></div>
+    <p class="label" data-reveal>Interessen</p>
+    <div class="chips big" data-reveal><span class="chip-big">Natur</span><span class="chip-big">Gesundheit</span><span class="chip-big">Psychologie &amp; Verhalten</span><span class="chip-big">Sport &amp; Leistung</span></div>
+    <p class="label" data-reveal>Kompetenzbereiche</p>
+    <div class="chips" data-reveal><span class="chip">Informatik-Grundlagen</span><span class="chip">Programmierung &amp; Softwareentwicklung</span><span class="chip">IT-Infrastruktur &amp; Systeme</span><span class="chip">Künstliche Intelligenz</span><span class="chip">IT-Governance, Risk &amp; Compliance</span><span class="chip">Data Analytics</span><span class="chip">Projektmanagement</span><span class="chip">Business &amp; Management</span></div>
+    <p class="label" data-reveal>Im Fokus</p>
+    <div class="chips" data-reveal><span class="chip chip-focus">SIEM &amp; OSINT</span><span class="chip chip-focus">IT-Infrastruktur &amp; Systems Engineering</span><span class="chip chip-focus">KI in der Cybersecurity</span><span class="chip chip-focus">Automatisierung</span><span class="chip chip-focus">Threat Detection</span><span class="chip chip-focus">Netzwerksicherheit</span><span class="chip chip-focus">Linux &amp; Scripting</span><span class="chip chip-focus">Virtualisierung &amp; Container</span></div>
+    <p class="label" data-reveal>Soft Skills</p>
+    <div class="chips" data-reveal><span class="chip">Analytisches Denken</span><span class="chip">Kritisches Denken</span><span class="chip">Problemlösung</span><span class="chip">Eigeninitiative</span><span class="chip">Anpassungsfähigkeit</span><span class="chip">Selbstreflexion</span></div>
+    <p class="label" data-reveal>Sprachen</p>
+    <div class="langs" data-reveal>
+      <div><b>Deutsch</b><span>Muttersprache</span></div>
+      <div><b>Englisch</b><span>C1</span></div>
+      <div><b>Türkisch</b><span>Muttersprache</span></div>
+      <div><b>Französisch</b><span>B2</span></div>
+    </div>
+  </section>
+
+  <!-- ===================== AUF EINEN BLICK (Venn-Diagramm) ===================== -->
+  <section id="profile" class="section">
+    <div class="sec-head" data-reveal="left" data-parallax="0.06"><h2 data-i18n="sec.profile">Auf einen Blick</h2></div>
+    <!-- Interaktives Venn-Diagramm, Inhalte in js/venn.js -->
+    <div id="venn" class="nm-card vn-card" data-reveal="scale"></div>
+  </section>
+
+  <!-- ===================== KONTAKT ===================== -->
+  <section id="contact" class="section">
+    <img class="c-avatar" data-reveal src="assets/img/CV_Foto_Farbe.png" alt="Portrait" style="object-position: center 25%;">
+    <span class="c-kicker" data-reveal><span class="sec-bin"></span> · <span data-i18n="nav.contact">Kontakt</span></span>
+    <a class="c-big js-email" data-reveal href="#">LET’S CONNECT</a>
+    <div class="c-links" data-reveal>
+      <a href="#" class="js-email js-email-text">E-Mail</a>
+      <a href="https://github.com/devSinanT" target="_blank" rel="noopener">GitHub</a>
+      <a href="assets/Lebenslauf.pdf" download data-i18n="cta.cvLong">Lebenslauf herunterladen</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p><span>© 2026 Sinan Tokkaya</span></p>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+<script src="js/netmap.js"></script>
+<script src="js/venn.js"></script>
+<script src="js/egg.js"></script>
+</body>
+</html>
