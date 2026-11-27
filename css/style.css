@@ -64,11 +64,6 @@ img { max-width: 100%; }
   transition: background 0.35s, backdrop-filter 0.35s, border-color 0.35s;
   pointer-events: none;
 }
-#site-header.scrolled {
-  background: transparent;
-  backdrop-filter: none; -webkit-backdrop-filter: none;
-  border-bottom-color: transparent;
-}
 #site-header nav {
   display: flex; align-items: center;
   gap: clamp(0.6rem, 2vw, 1.4rem);
@@ -138,23 +133,6 @@ img { max-width: 100%; }
   backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
   pointer-events: auto; flex-shrink: 0;
 }
-#nav-cta {
-  display: none; align-items: center; gap: 0.4rem; flex-shrink: 0;
-  pointer-events: auto; opacity: 0; transition: opacity 0.3s;
-}
-#nav-cta a {
-  display: inline-flex; align-items: center; min-height: 34px; padding: 0 0.95rem;
-  border-radius: 999px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.02em; white-space: nowrap;
-}
-#nav-cta .btn-acc { background: var(--acc); color: #fff; }
-#nav-cta .btn-acc:hover { color: #fff; filter: brightness(1.12); }
-#nav-cta .btn-ghost {
-  border: 1px solid rgba(var(--ink-rgb), 0.35);
-  background: rgba(var(--bg-rgb), 0.6);
-  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
-  color: var(--ink);
-}
-#nav-cta .btn-ghost:hover { color: var(--acc); }
 
 .lang-switch {
   display: flex; align-items: center; gap: 2px; padding: 3px;

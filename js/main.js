@@ -90,20 +90,11 @@ const CONFIG = {
   /* ---------- Header ---------- */
   function bindHeader() {
     const h = $('site-header');
-    const cta = $('nav-cta');
-    const heroCta = $('hero-cta');
     const st = $('statement');
     const apply = () => {
       h.classList.toggle('scrolled', window.scrollY > 40);
       // Header übernimmt die Hero-Farben, solange man im grauen Bereich ist
       h.classList.toggle('hero-zone', !!st && window.scrollY < st.offsetTop + st.offsetHeight * 0.45 - h.offsetHeight);
-      // CTA im Header einblenden, sobald die Hero-Buttons weg sind
-      const r = heroCta.getBoundingClientRect();
-      const show = r.bottom < h.offsetHeight;
-      const narrow = window.innerWidth < 600;
-      const em = $('nav-cta-email'); em.style.display = narrow ? 'none' : 'inline-flex';
-      if (show && cta.style.display !== 'flex') { cta.style.display = 'flex'; requestAnimationFrame(() => { cta.style.opacity = '1'; }); }
-      else if (!show && cta.style.display === 'flex') { cta.style.opacity = '0'; cta.style.display = 'none'; }
     };
     apply();
     window.addEventListener('scroll', apply, { passive: true });
